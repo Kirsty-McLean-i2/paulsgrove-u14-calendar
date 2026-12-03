@@ -58,7 +58,16 @@ def scrape():
         page.goto(TEAM_URL, wait_until="networkidle", timeout=60000)
         rows = page.evaluate(EXTRACT_JS)
         if not rows:
-            (ROOT / "debug.html").write_text(page.content(), encoding="utf-8")
+            # A bot check can resolve after a few seconds; try once more.
+            page.wait_for_timeout(8000)
+            rows = page.evaluate(EXTRACT_JS)
+        if not rows:
+            html = page.content()
+            (ROOT / "debug.html").write_text(html, encoding="utf-8")
+            text = page.inner_text("body")
+            print(f"DEBUG title={page.title()!r} url={page.url} html={len(html)} "
+                  f"rows={html.count('<tr')} fixture_links={html.count('displayFixture')}")
+            print("DEBUG text:", " | ".join(l.strip() for l in text.splitlines() if l.strip())[:3000])
         browser.close()
     return rows
 
