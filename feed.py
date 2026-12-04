@@ -9,6 +9,7 @@ browser (Playwright + Chromium). Every event's UID is the Full-Time fixture
 ID, so a moved kick-off or new venue updates the existing calendar event
 instead of adding a second one.
 """
+import csv
 import hashlib
 import json
 import re
@@ -30,6 +31,7 @@ ALARM_MINUTES = 120                  # reminder before kick-off (0 = none)
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "fixtures.json"
 STATE = ROOT / "state.json"
+DETAILS = ROOT / "match-details.csv"
 OUT = ROOT / "docs" / "paulsgrove-u14.ics"
 
 DATE_RE = re.compile(r"^\d{2}/\d{2}/\d{2}(\s+\d{2}:\d{2})?$")
@@ -128,8 +130,25 @@ def parse(row):
     }
 
 
+def load_details():
+    """Extra details typed in by hand, keyed by match date (DD/MM/YYYY)."""
+    details = {}
+    if not DETAILS.exists():
+        return details
+    with DETAILS.open(newline="", encoding="utf-8-sig") as fh:
+        for row in csv.DictReader(fh):
+            row = {k.strip().lower(): (v or "").strip() for k, v in row.items() if k}
+            try:
+                day = datetime.strptime(row.get("date", ""), "%d/%m/%Y").date()
+            except ValueError:
+                continue
+            details[day] = row
+    return details
+
+
 def build(rows):
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
+    details = load_details()
     now = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     events, seen = [], set()
 
@@ -148,6 +167,9 @@ def build(rows):
         played = not (cancelled or postponed) and re.match(r"^\d+\s*-\s*\d+", f["marker"])
         tbc = f["when"].hour == 0 and f["when"].minute == 0
         venue = "" if cancelled or postponed else f["venue"]
+        extra = details.get(f["when"].date(), {})
+        if extra.get("location") and not (cancelled or postponed):
+            venue = extra["location"]
 
         summary = (f"{SHORT_NAME} v {opponent} (H)" if at_home
                    else f"{opponent} v {SHORT_NAME} (A)")
@@ -166,6 +188,10 @@ def build(rows):
             desc.append(f"Result: {f['home']} {f['marker']} {f['away']}")
         if tbc:
             desc.append("Kick-off time not yet confirmed on FA Full-Time.")
+        if extra.get("meet_time"):
+            desc.append(f"Meet: {extra['meet_time']}")
+        if extra.get("notes"):
+            desc.append(extra["notes"])
         if f["id"]:
             desc.append("Match details: https://fulltime.thefa.com/"
                         f"displayFixture.html?id={f['id']}")
