@@ -1,0 +1,280 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//fulltime-feed//Paulsgrove U14//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Paulsgrove Athletic Youth U14
+X-WR-CALDESC:Hampshire Girls Youth Football League fixtures from FA Full-Ti
+ me
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-PUBLISHED-TTL:PT3H
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fa-30512472@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20260912T093000
+DTEND;TZID=Europe/London:20260912T110000
+SUMMARY:Paulsgrove U14 v AFC Whiteley Youth U14 (H)
+DESCRIPTION:Competition: League\nHome v AFC Whiteley Youth U14\nResult: Pau
+ lsgrove Athletic Youth U14 4 - 0 (HT 3-0) AFC Whiteley Youth U14\nMatch de
+ tails: https://fulltime.thefa.com/displayFixture.html?id=30512472
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-30512475@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20260919T100000
+DTEND;TZID=Europe/London:20260919T113000
+SUMMARY:Chineham Tigers U14 Girls Gold v Paulsgrove U14 (A)
+DESCRIPTION:Competition: League\nAway v Chineham Tigers U14 Girls Gold\nRes
+ ult: Chineham Tigers U14 Girls Gold 1 - 2 Paulsgrove Athletic Youth U14\nM
+ atch details: https://fulltime.thefa.com/displayFixture.html?id=30512475
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-30512481@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20260926T100000
+DTEND;TZID=Europe/London:20260926T113000
+SUMMARY:Paulsgrove U14 v Winchester City Flyers Girls U14 Wrens (H)
+DESCRIPTION:Competition: League\nHome v Winchester City Flyers Girls U14 Wr
+ ens\nResult: Paulsgrove Athletic Youth U14 1 - 0 Winchester City Flyers Gi
+ rls U14 Wrens\nMatch details: https://fulltime.thefa.com/displayFixture.ht
+ ml?id=30512481
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-30918774@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:Waltham Wolves Youth U14 Sirens v Paulsgrove U14 (A) - Cup - KO TBC
+DESCRIPTION:Competition: Cup\nAway v Waltham Wolves Youth U14 Sirens\nResul
+ t: Waltham Wolves Youth U14 Sirens 0 - 3 (HT 0-0) Paulsgrove Athletic Yout
+ h U14\nKick-off time not yet confirmed on FA Full-Time.\nMatch details: ht
+ tps://fulltime.thefa.com/displayFixture.html?id=30918774
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-30512484@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20261010T100000
+DTEND;TZID=Europe/London:20261010T113000
+SUMMARY:Paulsgrove U14 v Gosport Borough Youth U14 Bluebells (H)
+DESCRIPTION:Competition: League\nHome v Gosport Borough Youth U14 Bluebells
+ \nResult: Paulsgrove Athletic Youth U14 4 - 1 Gosport Borough Youth U14 Bl
+ uebells\nMatch details: https://fulltime.thefa.com/displayFixture.html?id=
+ 30512484
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-31026504@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Paulsgrove U14 v Romsey Town Youth U14 Lionesses (H) - Cup - KO TBC
+DESCRIPTION:Competition: Cup\nHome v Romsey Town Youth U14 Lionesses\nResul
+ t: Paulsgrove Athletic Youth U14 1 - 2 (HT 0-1) Romsey Town Youth U14 Lion
+ esses\nKick-off time not yet confirmed on FA Full-Time.\nMatch details: ht
+ tps://fulltime.thefa.com/displayFixture.html?id=31026504
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-8cbc40e4ccf4@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20261114T100000
+DTEND;TZID=Europe/London:20261114T113000
+SUMMARY:Oakley Youth U14 Oakley Girls v Paulsgrove U14 (A) - Hampshire FA C
+ ounty Cups Girls U14's Cup
+DESCRIPTION:Competition: Hampshire FA County Cups Girls U14's Cup\nAway v O
+ akley Youth U14 Oakley Girls\nResult: Oakley Youth U14 Oakley Girls 7 - 1 
+ (HT 3-0) Paulsgrove Athletic Youth U14
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-30512494@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20261121T100000
+DTEND;TZID=Europe/London:20261121T113000
+SUMMARY:Chineham Tigers U14 Girls Amber v Paulsgrove U14 (A)
+DESCRIPTION:Competition: League\nAway v Chineham Tigers U14 Girls Amber\nRe
+ sult: Chineham Tigers U14 Girls Amber 2 - 1 (HT 0-1) Paulsgrove Athletic Y
+ outh U14\nMatch details: https://fulltime.thefa.com/displayFixture.html?id
+ =30512494
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-30512498@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20261128T100000
+DTEND;TZID=Europe/London:20261128T113000
+SUMMARY:POSTPONED: AFC Whiteley Youth U14 v Paulsgrove U14 (A)
+DESCRIPTION:Competition: League\nAway v AFC Whiteley Youth U14\nMatch detai
+ ls: https://fulltime.thefa.com/displayFixture.html?id=30512498
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-30512512@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20261205T103000
+DTEND;TZID=Europe/London:20261205T120000
+SUMMARY:Gosport Borough Youth U14 Bluebells v Paulsgrove U14 (A)
+DESCRIPTION:Competition: League\nAway v Gosport Borough Youth U14 Bluebells
+ \nMatch details: https://fulltime.thefa.com/displayFixture.html?id=3051251
+ 2
+LOCATION:Gosport Borough Youth U10 Bluebells Girl
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gosport Borough Youth U14 Bluebells v Paulsgrove U14 (A)
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-30512509@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20261212T113000
+DTEND;TZID=Europe/London:20261212T130000
+SUMMARY:Winchester City Flyers Girls U14 Wrens v Paulsgrove U14 (A)
+DESCRIPTION:Competition: League\nAway v Winchester City Flyers Girls U14 Wr
+ ens\nMatch details: https://fulltime.thefa.com/displayFixture.html?id=3051
+ 2509
+LOCATION:Kgv 7(11v11)
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Winchester City Flyers Girls U14 Wrens v Paulsgrove U14 (A)
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-30512505@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20270109T100000
+DTEND;TZID=Europe/London:20270109T113000
+SUMMARY:Paulsgrove U14 v Chineham Tigers U14 Girls Gold (H)
+DESCRIPTION:Competition: League\nHome v Chineham Tigers U14 Girls Gold\nMat
+ ch details: https://fulltime.thefa.com/displayFixture.html?id=30512505
+LOCATION:Paulsgrove Athletic Youth U14
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Paulsgrove U14 v Chineham Tigers U14 Girls Gold (H)
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-30512516@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20270116T100000
+DTEND;TZID=Europe/London:20270116T113000
+SUMMARY:Paulsgrove U14 v Fleur De Lys Youth U14 Bluebells (H)
+DESCRIPTION:Competition: League\nHome v Fleur De Lys Youth U14 Bluebells\nM
+ atch details: https://fulltime.thefa.com/displayFixture.html?id=30512516
+LOCATION:Paulsgrove Athletic Youth U14
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Paulsgrove U14 v Fleur De Lys Youth U14 Bluebells (H)
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-30512521@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20270123T100000
+DTEND;TZID=Europe/London:20270123T113000
+SUMMARY:New Milton Tow v Paulsgrove U14 (A)
+DESCRIPTION:Competition: League\nAway v New Milton Tow\nMatch details: http
+ s://fulltime.thefa.com/displayFixture.html?id=30512521
+LOCATION:New Milton Town Women New Milton Town U1
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New Milton Tow v Paulsgrove U14 (A)
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-30512524@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20270130T100000
+DTEND;TZID=Europe/London:20270130T113000
+SUMMARY:Paulsgrove U14 v Chineham Tigers U14 Girls Amber (H)
+DESCRIPTION:Competition: League\nHome v Chineham Tigers U14 Girls Amber\nMa
+ tch details: https://fulltime.thefa.com/displayFixture.html?id=30512524
+LOCATION:Paulsgrove Athletic Youth U14
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Paulsgrove U14 v Chineham Tigers U14 Girls Amber (H)
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-30512487@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20270206T100000
+DTEND;TZID=Europe/London:20270206T113000
+SUMMARY:Fleur De Lys Youth U14 Bluebells v Paulsgrove U14 (A)
+DESCRIPTION:Competition: League\nAway v Fleur De Lys Youth U14 Bluebells\nM
+ atch details: https://fulltime.thefa.com/displayFixture.html?id=30512487
+LOCATION:Fleur De Lys Youth U11 Bluebells Girls
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fleur De Lys Youth U14 Bluebells v Paulsgrove U14 (A)
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-30512492@fulltime.thefa.com
+DTSTAMP:20261204T112158Z
+SEQUENCE:0
+DTSTART;TZID=Europe/London:20270227T100000
+DTEND;TZID=Europe/London:20270227T113000
+SUMMARY:Paulsgrove U14 v New Milton Tow (H)
+DESCRIPTION:Competition: League\nHome v New Milton Tow\nMatch details: http
+ s://fulltime.thefa.com/displayFixture.html?id=30512492
+LOCATION:Paulsgrove Athletic Youth U14
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Paulsgrove U14 v New Milton Tow (H)
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
